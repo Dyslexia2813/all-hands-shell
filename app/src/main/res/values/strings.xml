@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">All Hands</string>
+    <string name="fullscreen">Полный экран</string>
+    <string name="reload">Обновить страницу</string>
+</resources>
